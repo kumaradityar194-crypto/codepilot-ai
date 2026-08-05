@@ -1,0 +1,14 @@
+﻿venv/
+__pycache__/
+*.pyc
+.env
+embeddings/
+repositories/
+models/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+Thumbs.db
+.vscode/
+*.faiss
+*.pkl

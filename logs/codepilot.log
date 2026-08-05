@@ -1,0 +1,1782 @@
+2026-07-21 16:33:15.887 | INFO     | backend.main:home:15 - Health endpoint called
+2026-07-21 16:46:47.002 | INFO     | backend.ingestion.clone_service:clone_repository:50 - Cloning repository: https://github.com/langchain-ai/langchain
+2026-07-21 17:03:48.236 | INFO     | backend.ingestion.clone_service:clone_repository:50 - Cloning repository: https://github.com/octocat/Hello-World
+2026-07-21 17:03:50.921 | SUCCESS  | backend.ingestion.clone_service:clone_repository:59 - Repository cloned successfully.
+2026-07-21 17:04:02.490 | INFO     | backend.ingestion.clone_service:clone_repository:46 - Repository already exists: repositories\langchain
+2026-07-21 17:06:45.359 | INFO     | backend.ingestion.clone_service:clone_repository:46 - Repository already exists: repositories\langchain
+2026-07-21 17:15:10.452 | INFO     | backend.ingestion.clone_service:clone_repository:46 - Repository already exists: repositories\langchain
+2026-07-21 17:17:22.071 | INFO     | backend.services.metadata_service:extract:40 - Extracting metadata from repositories\langchain
+2026-07-21 17:17:22.072 | SUCCESS  | backend.services.metadata_service:extract:77 - Metadata extraction completed.
+2026-07-21 17:22:13.138 | INFO     | backend.ingestion.clone_service:clone_repository:50 - Cloning repository: https://github.com/langchain-ai/langchain
+2026-07-21 17:27:08.477 | SUCCESS  | backend.ingestion.clone_service:clone_repository:59 - Repository cloned successfully.
+2026-07-21 17:27:42.006 | INFO     | backend.services.metadata_service:extract:40 - Extracting metadata from repositories\langchain
+2026-07-21 17:27:42.131 | SUCCESS  | backend.services.metadata_service:extract:77 - Metadata extraction completed.
+2026-07-21 22:08:34.999 | INFO     | backend.services.repository_loader:load_repository:53 - Loading repository: repositories\langchain
+2026-07-21 22:08:58.448 | SUCCESS  | backend.services.repository_loader:load_repository:94 - 2731 repository files loaded.
+2026-07-21 22:12:40.146 | INFO     | backend.services.repository_loader:load_repository:53 - Loading repository: repositories\langchain
+2026-07-21 22:12:40.683 | SUCCESS  | backend.services.repository_loader:load_repository:94 - 2731 repository files loaded.
+2026-07-21 22:12:40.683 | INFO     | backend.services.document_converter:convert:19 - Converting documents to LangChain format...
+2026-07-21 22:12:40.692 | SUCCESS  | backend.services.document_converter:convert:36 - 2731 LangChain documents created.
+2026-07-21 22:16:42.801 | INFO     | backend.services.repository_loader:load_repository:53 - Loading repository: repositories\langchain
+2026-07-21 22:16:43.213 | SUCCESS  | backend.services.repository_loader:load_repository:94 - 2731 repository files loaded.
+2026-07-21 22:16:43.213 | INFO     | backend.services.document_converter:convert:19 - Converting documents to LangChain format...
+2026-07-21 22:16:43.222 | SUCCESS  | backend.services.document_converter:convert:37 - 2731 LangChain documents created.
+2026-07-21 22:16:43.223 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-07-21 22:16:43.524 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 19856 chunks created.
+2026-07-21 22:39:24.593 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-21 22:53:44.580 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-21 23:11:23.831 | INFO     | backend.services.repository_loader:load_repository:53 - Loading repository: repositories\langchain
+2026-07-21 23:11:42.569 | SUCCESS  | backend.services.repository_loader:load_repository:94 - 2731 repository files loaded.
+2026-07-21 23:11:42.569 | INFO     | backend.services.document_converter:convert:19 - Converting documents to LangChain format...
+2026-07-21 23:11:42.578 | SUCCESS  | backend.services.document_converter:convert:37 - 2731 LangChain documents created.
+2026-07-21 23:11:42.579 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-07-21 23:11:42.944 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 19856 chunks created.
+2026-07-21 23:11:42.945 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-21 23:11:56.882 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-21 23:11:56.883 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-07-21 23:41:43.620 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-07-21 23:41:43.621 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\langchain
+2026-07-21 23:41:43.705 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-07-21 23:41:43.706 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-21 23:41:43.887 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-21 23:41:43.895 | INFO     | backend.services.vector_store:search:53 - Searching: How does LangChain memory work?
+2026-07-21 23:41:43.920 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-21 23:47:02.854 | INFO     | backend.services.llm_service:load:22 - Loading Gemini...
+2026-07-21 23:47:03.245 | SUCCESS  | backend.services.llm_service:load:30 - Gemini Loaded.
+2026-07-21 23:49:55.296 | INFO     | backend.services.llm_service:load:22 - Loading Gemini...
+2026-07-21 23:49:55.673 | SUCCESS  | backend.services.llm_service:load:30 - Gemini Loaded.
+2026-07-21 23:52:36.463 | INFO     | backend.services.llm_service:load:25 - Loading HuggingFace LLM...
+2026-07-21 23:52:36.574 | SUCCESS  | backend.services.llm_service:load:40 - HuggingFace LLM Loaded.
+2026-07-21 23:57:48.825 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-21 23:58:02.313 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-21 23:58:02.313 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\faiss_index
+2026-07-22 00:00:30.058 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-22 00:00:41.916 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-22 00:00:41.916 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-22 00:00:42.190 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-22 00:00:42.190 | INFO     | backend.services.llm_service:load:25 - Loading HuggingFace LLM...
+2026-07-22 00:00:42.270 | SUCCESS  | backend.services.llm_service:load:40 - HuggingFace LLM Loaded.
+2026-07-22 00:00:42.271 | INFO     | backend.services.vector_store:search:53 - Searching: How does LangChain memory work?
+2026-07-22 00:00:42.531 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-22 00:06:51.502 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-22 00:07:03.345 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-22 00:07:03.345 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-22 00:07:03.629 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-22 00:07:03.629 | INFO     | backend.services.llm_service:load:25 - Loading HuggingFace LLM...
+2026-07-22 00:07:03.728 | SUCCESS  | backend.services.llm_service:load:40 - HuggingFace LLM Loaded.
+2026-07-22 00:07:03.728 | INFO     | backend.services.vector_store:search:53 - Searching: How does LangChain memory work?
+2026-07-22 00:07:03.777 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-22 00:09:00.075 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-22 00:09:13.123 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-22 00:09:13.124 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-22 00:09:13.367 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-22 00:09:13.367 | INFO     | backend.services.llm_service:load:25 - Loading HuggingFace LLM...
+2026-07-22 00:09:13.447 | SUCCESS  | backend.services.llm_service:load:40 - HuggingFace LLM Loaded.
+2026-07-22 00:09:13.447 | INFO     | backend.services.vector_store:search:53 - Searching: How does LangChain memory work?
+2026-07-22 00:09:13.493 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-22 00:24:11.140 | INFO     | backend.services.llm_service:load:22 - Loading Grok Client...
+2026-07-22 00:24:11.280 | SUCCESS  | backend.services.llm_service:load:29 - Grok Client Loaded.
+2026-07-22 00:28:07.202 | INFO     | backend.services.llm_service:load:22 - Loading Grok Client...
+2026-07-22 00:28:07.334 | SUCCESS  | backend.services.llm_service:load:29 - Grok Client Loaded.
+2026-07-22 00:35:04.804 | INFO     | backend.services.llm_service:load:20 - Loading Gemini LLM...
+2026-07-22 00:35:05.190 | SUCCESS  | backend.services.llm_service:load:28 - Gemini LLM Loaded Successfully.
+2026-07-22 00:36:39.525 | INFO     | backend.services.llm_service:load:20 - Loading Gemini LLM...
+2026-07-22 00:36:39.909 | SUCCESS  | backend.services.llm_service:load:28 - Gemini LLM Loaded Successfully.
+2026-07-22 00:38:43.188 | INFO     | backend.services.llm_service:load:20 - Loading Gemini LLM...
+2026-07-22 00:38:43.564 | SUCCESS  | backend.services.llm_service:load:28 - Gemini LLM Loaded Successfully.
+2026-07-22 00:42:31.242 | INFO     | backend.services.llm_service:load:20 - Loading Gemini LLM...
+2026-07-22 00:42:31.647 | SUCCESS  | backend.services.llm_service:load:28 - Gemini LLM Loaded Successfully.
+2026-07-22 14:19:31.154 | INFO     | backend.services.llm_service:load:20 - Loading HuggingFace Client...
+2026-07-22 14:19:31.155 | SUCCESS  | backend.services.llm_service:load:26 - HuggingFace Client Loaded.
+2026-07-22 14:21:04.267 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-22 14:21:51.408 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-22 14:21:51.410 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-22 14:21:53.035 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-22 14:21:53.036 | INFO     | backend.services.llm_service:load:20 - Loading HuggingFace Client...
+2026-07-22 14:21:53.036 | SUCCESS  | backend.services.llm_service:load:26 - HuggingFace Client Loaded.
+2026-07-22 14:21:53.036 | INFO     | backend.services.vector_store:search:53 - Searching: How does LangChain memory work?
+2026-07-22 14:21:53.317 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 19:31:39.910 | INFO     | backend.main:home:15 - Health endpoint called
+2026-07-29 19:34:59.927 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 19:35:14.831 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 19:35:14.831 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 19:35:16.842 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 19:35:16.842 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 19:37:56.675 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 19:38:08.871 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 19:38:08.872 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 19:38:09.870 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 19:38:09.874 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 19:38:31.845 | SUCCESS  | backend.services.llm_service:load:47 - Local Qwen Loaded Successfully!
+2026-07-29 19:38:57.363 | INFO     | backend.main:home:24 - Health endpoint called
+2026-07-29 19:39:35.885 | INFO     | backend.main:ask:36 - Question: what is bianry search
+2026-07-29 19:39:35.890 | INFO     | backend.services.vector_store:search:53 - Searching: what is bianry search
+2026-07-29 19:39:38.090 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 19:42:18.592 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 19:42:35.345 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 19:42:35.350 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 19:42:36.774 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 19:42:36.776 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 19:43:02.301 | SUCCESS  | backend.services.llm_service:load:50 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 19:44:10.325 | INFO     | backend.main:ask:36 - Question: what is langchain
+2026-07-29 19:44:10.331 | INFO     | backend.services.vector_store:search:53 - Searching: what is langchain
+2026-07-29 19:44:11.518 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 19:51:44.273 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 19:51:56.048 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 19:51:56.052 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 19:51:57.698 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 19:51:57.699 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 19:52:30.524 | SUCCESS  | backend.services.llm_service:load:50 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 19:53:14.482 | INFO     | backend.main:home:24 - Health endpoint called
+2026-07-29 19:53:16.823 | INFO     | backend.main:home:24 - Health endpoint called
+2026-07-29 19:54:31.614 | INFO     | backend.main:home:24 - Health endpoint called
+2026-07-29 19:54:53.563 | INFO     | backend.main:ask:36 - Question: what is langchain
+2026-07-29 19:54:53.568 | INFO     | backend.services.vector_store:search:53 - Searching: what is langchain
+2026-07-29 19:54:54.489 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 20:03:46.041 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 20:03:58.305 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 20:03:58.306 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 20:03:58.853 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 20:03:58.853 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 20:04:36.075 | SUCCESS  | backend.services.llm_service:load:50 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 20:06:15.455 | INFO     | backend.main:home:24 - Health endpoint called
+2026-07-29 20:06:35.069 | INFO     | backend.main:ask:36 - Question: what is langchain
+2026-07-29 20:06:35.072 | INFO     | backend.services.vector_store:search:53 - Searching: what is langchain
+2026-07-29 20:06:35.975 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 20:55:12.270 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 20:55:22.883 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 20:55:22.885 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 20:55:24.306 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 20:55:24.313 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 20:55:47.996 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 20:57:45.010 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 20:57:54.330 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 20:57:54.330 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 20:57:54.740 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 20:57:54.740 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 21:00:26.301 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 21:00:36.207 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 21:00:36.207 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 21:00:36.504 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 21:00:36.505 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 21:00:42.960 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 21:01:47.780 | INFO     | backend.main:home:24 - Health endpoint called
+2026-07-29 21:02:20.463 | INFO     | backend.main:ask:36 - Question: what is langchain
+2026-07-29 21:02:20.465 | INFO     | backend.services.vector_store:search:53 - Searching: what is langchain
+2026-07-29 21:02:21.328 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 21:03:56.927 | INFO     | backend.main:ask:36 - Question: what is langchain explain in 500 word
+2026-07-29 21:03:56.928 | INFO     | backend.services.vector_store:search:53 - Searching: what is langchain explain in 500 word
+2026-07-29 21:03:57.131 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 21:57:15.794 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 21:57:26.531 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 21:57:26.531 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 21:57:27.038 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 21:57:27.039 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 21:57:34.029 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 22:21:14.572 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 22:21:25.980 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 22:21:25.980 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 22:21:27.305 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 22:21:27.308 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 22:21:39.318 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 22:24:00.378 | INFO     | backend.main:home:30 - Health endpoint called
+2026-07-29 22:24:43.705 | INFO     | backend.main:index:58 - Indexing Repository: https://github.com/langchain-ai/langchain
+2026-07-29 22:24:43.706 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-07-29 22:24:43.710 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: langchain
+2026-07-29 22:24:43.713 | INFO     | backend.services.repository_loader:load_repository:53 - Loading repository: repositories\langchain
+2026-07-29 22:25:10.157 | SUCCESS  | backend.services.repository_loader:load_repository:94 - 2731 repository files loaded.
+2026-07-29 22:25:10.246 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-07-29 22:25:14.492 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 19856 chunks created.
+2026-07-29 22:25:14.492 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 22:25:25.675 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 22:25:25.676 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-07-29 22:36:08.665 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 22:36:17.617 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 22:36:17.618 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 22:36:17.972 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 22:36:17.973 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 22:36:24.138 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 22:39:10.325 | INFO     | backend.main:index:58 - Indexing Repository: https://github.com/langchain-ai/langchain
+2026-07-29 22:39:10.326 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-07-29 22:39:10.331 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: langchain
+2026-07-29 22:39:10.332 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\langchain
+2026-07-29 22:39:11.021 | WARNING  | backend.services.repository_loader:load_repository:66 - Reached file limit (300).
+2026-07-29 22:39:11.024 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 300 repository files loaded.
+2026-07-29 22:39:11.033 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-07-29 22:39:11.283 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 3714 chunks created.
+2026-07-29 22:39:11.287 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 22:39:24.055 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 22:39:24.115 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-07-29 22:58:40.339 | INFO     | backend.main:index:58 - Indexing Repository: https://github.com/octocat/Hello-World
+2026-07-29 22:58:40.357 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-07-29 22:58:40.379 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: Hello-World
+2026-07-29 22:58:40.406 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\Hello-World
+2026-07-29 22:58:40.511 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 0 repository files loaded.
+2026-07-29 22:58:40.517 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-07-29 22:58:40.518 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 0 chunks created.
+2026-07-29 22:58:40.523 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 22:58:50.107 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 22:58:50.118 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-07-29 23:00:11.969 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-07-29 23:00:11.972 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\langchain
+2026-07-29 23:00:12.005 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-07-29 23:00:12.005 | SUCCESS  | backend.services.indexing_service:index_repository:67 - Repository Indexed Successfully!
+2026-07-29 23:01:34.110 | INFO     | backend.services.embedding_service:load:22 - Loading HuggingFace Embedding Model...
+2026-07-29 23:01:42.224 | SUCCESS  | backend.services.embedding_service:load:30 - HuggingFace model loaded.
+2026-07-29 23:01:42.225 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:01:43.393 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:01:43.395 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:01:52.029 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:04:18.343 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:04:21.598 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:04:26.659 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:04:26.660 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:04:26.972 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:04:26.976 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:04:31.518 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:04:31.519 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:04:32.275 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:04:32.284 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:04:36.583 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:04:36.616 | INFO     | backend.main:startup:27 - Initializing Services...
+2026-07-29 23:04:36.617 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:04:36.617 | SUCCESS  | backend.main:startup:34 - Application Ready.
+2026-07-29 23:04:45.687 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:04:45.786 | INFO     | backend.main:startup:27 - Initializing Services...
+2026-07-29 23:04:45.787 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:04:45.789 | SUCCESS  | backend.main:startup:34 - Application Ready.
+2026-07-29 23:05:29.661 | INFO     | backend.main:index:78 - Indexing Repository: https://github.com/octocat/Hello-World
+2026-07-29 23:05:29.666 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-07-29 23:05:29.672 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: Hello-World
+2026-07-29 23:05:29.674 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\Hello-World
+2026-07-29 23:05:29.694 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 0 repository files loaded.
+2026-07-29 23:05:29.696 | WARNING  | backend.services.indexing_service:index_repository:32 - No supported repository files found.
+2026-07-29 23:07:23.056 | INFO     | backend.main:index:78 - Indexing Repository: https://github.com/pallets/itsdangerous
+2026-07-29 23:07:23.057 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-07-29 23:07:23.062 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/pallets/itsdangerous
+2026-07-29 23:07:28.207 | SUCCESS  | backend.services.github_service:clone_repository:30 - Repository cloned successfully.
+2026-07-29 23:07:28.216 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\itsdangerous
+2026-07-29 23:07:29.048 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 14 repository files loaded.
+2026-07-29 23:07:29.065 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-07-29 23:07:29.107 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 69 chunks created.
+2026-07-29 23:07:29.109 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:07:29.115 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-07-29 23:08:04.622 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-07-29 23:08:04.628 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\itsdangerous
+2026-07-29 23:08:04.662 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-07-29 23:08:04.666 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-07-29 23:12:22.167 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:12:32.725 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:12:32.726 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:12:41.744 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:12:41.757 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:12:42.200 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:12:42.276 | INFO     | backend.main:startup:27 - Initializing Services...
+2026-07-29 23:12:42.277 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:12:42.278 | SUCCESS  | backend.main:startup:34 - Application Ready.
+2026-07-29 23:13:21.097 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:13:30.460 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:13:30.461 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:13:40.510 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:13:40.513 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:13:40.896 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:13:40.937 | INFO     | backend.main:startup:27 - Initializing Services...
+2026-07-29 23:13:40.938 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:13:40.939 | SUCCESS  | backend.main:startup:34 - Application Ready.
+2026-07-29 23:14:04.156 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:14:12.456 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:14:12.456 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:14:19.886 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:14:19.890 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:14:20.287 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:14:20.324 | INFO     | backend.main:startup:28 - Initializing Services...
+2026-07-29 23:14:20.324 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:14:20.326 | SUCCESS  | backend.main:startup:35 - Application Ready.
+2026-07-29 23:14:35.191 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:14:43.560 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:14:43.560 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:14:49.983 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:14:50.089 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:14:50.089 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:14:50.212 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:14:50.218 | INFO     | backend.main:startup:28 - Initializing Services...
+2026-07-29 23:14:50.218 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:14:50.220 | SUCCESS  | backend.main:startup:35 - Application Ready.
+2026-07-29 23:14:59.606 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:14:59.606 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:15:09.249 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:15:09.254 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:15:09.513 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:15:09.549 | INFO     | backend.main:startup:28 - Initializing Services...
+2026-07-29 23:15:09.550 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:15:09.551 | SUCCESS  | backend.main:startup:35 - Application Ready.
+2026-07-29 23:17:46.997 | INFO     | backend.main:ask:124 - Repository: itsdangerous
+2026-07-29 23:17:46.998 | INFO     | backend.main:ask:128 - Question: what is singer
+2026-07-29 23:17:46.999 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\itsdangerous
+2026-07-29 23:17:47.251 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:17:47.257 | INFO     | backend.services.vector_store:search:53 - Searching: what is singer
+2026-07-29 23:17:47.989 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-07-29 23:40:36.039 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:40:41.093 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:40:46.880 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:40:46.881 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:40:51.382 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:40:51.384 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:41:00.778 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:41:00.818 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:41:01.769 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:41:01.914 | INFO     | backend.main:startup:28 - Initializing Services...
+2026-07-29 23:41:01.920 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:41:01.921 | SUCCESS  | backend.main:startup:35 - Application Ready.
+2026-07-29 23:41:08.871 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:41:08.885 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:41:09.681 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:41:09.800 | INFO     | backend.main:startup:28 - Initializing Services...
+2026-07-29 23:41:09.801 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:41:09.801 | SUCCESS  | backend.main:startup:35 - Application Ready.
+2026-07-29 23:41:47.527 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:41:55.716 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:41:56.884 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:41:56.891 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:42:06.948 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:42:06.953 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:42:10.025 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:42:10.027 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:42:10.234 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:42:10.234 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:42:10.255 | INFO     | backend.main:startup:30 - Initializing Services...
+2026-07-29 23:42:10.255 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:42:10.255 | SUCCESS  | backend.main:startup:37 - Application Ready.
+2026-07-29 23:42:21.098 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:42:21.117 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:42:21.862 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:42:21.865 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:42:21.971 | INFO     | backend.main:startup:30 - Initializing Services...
+2026-07-29 23:42:21.974 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:42:21.974 | SUCCESS  | backend.main:startup:37 - Application Ready.
+2026-07-29 23:42:44.231 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:42:47.603 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:42:51.106 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:42:51.106 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:42:55.431 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:42:55.432 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:42:56.456 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:42:56.457 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:42:56.570 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:42:56.571 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:42:56.577 | INFO     | backend.main:startup:30 - Initializing Services...
+2026-07-29 23:42:56.578 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:42:56.578 | SUCCESS  | backend.main:startup:37 - Application Ready.
+2026-07-29 23:43:05.312 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:43:05.317 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:43:05.673 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:43:05.676 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:43:05.693 | INFO     | backend.main:startup:30 - Initializing Services...
+2026-07-29 23:43:05.694 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:43:05.695 | SUCCESS  | backend.main:startup:37 - Application Ready.
+2026-07-29 23:43:27.784 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-07-29 23:43:35.090 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-07-29 23:43:35.090 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-07-29 23:43:39.075 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-07-29 23:43:39.076 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-07-29 23:43:39.193 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-07-29 23:43:39.194 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:43:39.212 | INFO     | backend.main:startup:30 - Initializing Services...
+2026-07-29 23:43:39.213 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-07-29 23:43:39.213 | SUCCESS  | backend.main:startup:37 - Application Ready.
+2026-07-29 23:47:33.768 | INFO     | backend.main:search_code:163 - Searching 'singer' in 'itsdangerous'
+2026-07-29 23:47:33.771 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\itsdangerous
+2026-07-29 23:47:33.774 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 12:38:37.748 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 12:38:48.498 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 12:38:48.499 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 12:38:55.087 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 12:38:55.091 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 12:38:56.402 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 12:38:56.403 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:38:56.403 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:38:56.461 | INFO     | backend.main:startup:31 - Initializing Services...
+2026-08-02 12:38:56.461 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:38:56.461 | SUCCESS  | backend.main:startup:38 - Application Ready.
+2026-08-02 12:40:44.064 | INFO     | backend.main:home:81 - Health endpoint called
+2026-08-02 12:42:06.637 | INFO     | backend.main:explain_file:194 - Explaining 'src/itsdangerous/signer.py' from 'itsdangerous'
+2026-08-02 12:51:04.734 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 12:51:13.078 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 12:51:13.079 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 12:51:22.834 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 12:51:22.843 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 12:51:24.253 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 12:51:24.253 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:51:24.255 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:51:24.385 | INFO     | backend.main:startup:31 - Initializing Services...
+2026-08-02 12:51:24.386 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:51:24.386 | SUCCESS  | backend.main:startup:38 - Application Ready.
+2026-08-02 12:51:50.555 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 12:51:58.206 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 12:51:58.206 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 12:52:03.296 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 12:52:03.297 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 12:52:03.493 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 12:52:03.494 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:52:03.494 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:52:03.505 | INFO     | backend.main:startup:31 - Initializing Services...
+2026-08-02 12:52:03.506 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:52:03.506 | SUCCESS  | backend.main:startup:38 - Application Ready.
+2026-08-02 12:52:23.038 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 12:52:30.523 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 12:52:30.524 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 12:52:35.149 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 12:52:35.150 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 12:52:35.323 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 12:52:35.325 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:52:35.325 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:52:35.325 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:52:35.332 | INFO     | backend.main:startup:34 - Initializing Services...
+2026-08-02 12:52:35.332 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:52:35.332 | SUCCESS  | backend.main:startup:40 - Application Ready.
+2026-08-02 12:52:50.220 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 12:52:57.771 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 12:52:57.771 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 12:53:00.725 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 12:53:00.725 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 12:53:00.819 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 12:53:00.820 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:53:00.820 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:53:00.820 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 12:53:00.826 | INFO     | backend.main:startup:34 - Initializing Services...
+2026-08-02 12:53:00.826 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 12:53:00.826 | SUCCESS  | backend.main:startup:40 - Application Ready.
+2026-08-02 12:53:20.312 | INFO     | backend.main:home:90 - Health endpoint called
+2026-08-02 12:55:18.531 | INFO     | backend.main:explain_function_api:224 - Explaining Function: sign
+2026-08-02 13:02:15.354 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:02:23.695 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:02:23.697 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:02:30.739 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:02:30.744 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:02:31.026 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:02:31.027 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:02:31.027 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:02:31.028 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:02:31.080 | INFO     | backend.main:startup:34 - Initializing Services...
+2026-08-02 13:02:31.081 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:02:31.081 | SUCCESS  | backend.main:startup:40 - Application Ready.
+2026-08-02 13:03:07.318 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:03:19.481 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:03:19.482 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:03:28.042 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:03:28.050 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:03:28.584 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:03:28.586 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:03:28.588 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:03:28.589 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:03:28.658 | INFO     | backend.main:startup:34 - Initializing Services...
+2026-08-02 13:03:28.658 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:03:28.659 | SUCCESS  | backend.main:startup:40 - Application Ready.
+2026-08-02 13:04:04.658 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:04:13.720 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:04:13.720 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:04:22.065 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:04:22.068 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:04:22.332 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:04:22.333 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:04:22.333 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:04:22.334 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:04:22.356 | INFO     | backend.main:startup:34 - Initializing Services...
+2026-08-02 13:04:22.357 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:04:22.359 | SUCCESS  | backend.main:startup:40 - Application Ready.
+2026-08-02 13:05:13.132 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:05:21.541 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:05:21.542 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:05:25.966 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:05:25.967 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:05:26.096 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:05:26.096 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:05:26.096 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:05:26.096 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:05:26.097 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:05:26.127 | INFO     | backend.main:startup:37 - Initializing Services...
+2026-08-02 13:05:26.127 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:05:26.127 | SUCCESS  | backend.main:startup:43 - Application Ready.
+2026-08-02 13:05:43.736 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:05:52.154 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:05:52.154 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:05:56.081 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:05:56.081 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:05:56.177 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:05:56.178 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:05:56.178 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:05:56.178 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:05:56.178 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:05:56.185 | INFO     | backend.main:startup:37 - Initializing Services...
+2026-08-02 13:05:56.186 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:05:56.186 | SUCCESS  | backend.main:startup:43 - Application Ready.
+2026-08-02 13:21:17.178 | INFO     | backend.main:home:98 - Health endpoint called
+2026-08-02 13:21:54.753 | INFO     | backend.main:repository_summary_api:254 - Generating Repository Summary: itsdangerous
+2026-08-02 13:26:22.100 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:26:33.156 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:26:33.159 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:26:45.367 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:26:45.374 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:26:46.396 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:26:46.406 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:26:46.420 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:26:46.479 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:26:46.497 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:26:46.753 | INFO     | backend.main:startup:37 - Initializing Services...
+2026-08-02 13:26:46.763 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:26:46.772 | SUCCESS  | backend.main:startup:43 - Application Ready.
+2026-08-02 13:27:52.859 | INFO     | backend.main:repository_summary_api:254 - Generating Repository Summary: itsdangerous
+2026-08-02 13:31:18.593 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:31:27.605 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:31:27.606 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:31:35.582 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:31:35.587 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:31:35.754 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:31:35.754 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:31:35.755 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:31:35.755 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:31:35.755 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:31:35.789 | INFO     | backend.main:startup:37 - Initializing Services...
+2026-08-02 13:31:35.789 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:31:35.789 | SUCCESS  | backend.main:startup:43 - Application Ready.
+2026-08-02 13:33:56.846 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:34:06.784 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:34:06.785 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:34:17.775 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:34:17.784 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:34:18.433 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:34:18.436 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:34:18.438 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:34:18.439 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:34:18.440 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:34:18.442 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:34:18.552 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 13:34:18.553 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:34:18.553 | SUCCESS  | backend.main:startup:49 - Application Ready.
+2026-08-02 13:35:14.173 | INFO     | backend.main:home:106 - Health endpoint called
+2026-08-02 13:35:57.328 | INFO     | backend.main:review_repository:265 - Reviewing Repository: itsdangerous
+2026-08-02 13:42:34.572 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:42:42.773 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:42:42.773 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:42:50.415 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:42:50.428 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:42:51.194 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:42:51.196 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:42:51.197 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:42:51.198 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:42:51.199 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:42:51.202 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:42:51.334 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 13:42:51.336 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:42:51.337 | SUCCESS  | backend.main:startup:49 - Application Ready.
+2026-08-02 13:43:39.497 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:43:51.162 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:43:51.163 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:44:01.513 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:44:01.526 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:44:02.274 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:44:02.276 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:44:02.278 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:44:02.279 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:44:02.283 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:44:02.289 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:44:02.385 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 13:44:02.386 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:44:02.387 | SUCCESS  | backend.main:startup:49 - Application Ready.
+2026-08-02 13:46:48.680 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:46:58.524 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:46:58.524 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:47:03.820 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:47:03.825 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:47:04.034 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:47:04.035 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:47:04.035 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:04.035 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:04.035 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:04.035 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:04.077 | INFO     | backend.main:startup:48 - Initializing Services...
+2026-08-02 13:47:04.078 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:47:04.078 | SUCCESS  | backend.main:startup:54 - Application Ready.
+2026-08-02 13:47:30.602 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:47:43.438 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:47:49.691 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:47:58.651 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:47:58.651 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:58.651 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:47:58.808 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:47:58.808 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:47:58.808 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:58.808 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:58.809 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:58.809 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:47:58.816 | INFO     | backend.main:startup:54 - Initializing Services...
+2026-08-02 13:47:58.817 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:47:58.817 | SUCCESS  | backend.main:startup:60 - Application Ready.
+2026-08-02 13:48:09.385 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:48:15.379 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:48:16.805 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:48:23.763 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:48:23.763 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:48:23.763 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:48:23.931 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:48:23.932 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:48:23.932 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:48:23.932 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:48:23.932 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:48:23.932 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:48:23.940 | INFO     | backend.main:startup:54 - Initializing Services...
+2026-08-02 13:48:23.940 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:48:23.941 | SUCCESS  | backend.main:startup:60 - Application Ready.
+2026-08-02 13:48:37.627 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:48:50.695 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:48:53.754 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:49:01.125 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:49:01.125 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:01.126 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:49:01.288 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:49:01.289 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:49:01.289 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:01.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:01.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:01.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:01.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:01.307 | INFO     | backend.main:startup:54 - Initializing Services...
+2026-08-02 13:49:01.307 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:49:01.307 | SUCCESS  | backend.main:startup:60 - Application Ready.
+2026-08-02 13:49:20.963 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:49:29.908 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:49:29.908 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:49:34.368 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:49:34.370 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:49:34.486 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:49:34.486 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:49:34.486 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:34.487 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:34.487 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:34.487 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:34.487 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:49:34.495 | INFO     | backend.main:startup:54 - Initializing Services...
+2026-08-02 13:49:34.495 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:49:34.495 | SUCCESS  | backend.main:startup:60 - Application Ready.
+2026-08-02 13:50:17.272 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:50:26.949 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:50:26.951 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:50:36.493 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:50:36.496 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:50:36.961 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:50:36.962 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:50:36.963 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:50:36.965 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:50:36.966 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:50:36.967 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:50:36.968 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:50:37.043 | INFO     | backend.main:startup:54 - Initializing Services...
+2026-08-02 13:50:37.044 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:50:37.045 | SUCCESS  | backend.main:startup:60 - Application Ready.
+2026-08-02 13:50:53.918 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:51:02.442 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:51:02.443 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:51:07.099 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:51:07.101 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:51:07.420 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:51:07.421 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:51:07.422 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:51:07.422 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:51:07.422 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:51:07.422 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:51:07.422 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:51:07.448 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 13:51:07.448 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:51:07.448 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 13:52:06.276 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 13:52:17.588 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 13:52:17.590 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 13:52:29.825 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 13:52:29.826 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 13:52:30.148 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 13:52:30.150 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:52:30.150 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:52:30.151 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:52:30.152 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:52:30.154 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:52:30.154 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 13:52:30.210 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 13:52:30.211 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 13:52:30.212 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 13:52:44.923 | INFO     | backend.main:home:118 - Health endpoint called
+2026-08-02 13:53:33.133 | INFO     | backend.main:generate_tests:294 - Generating Tests: src/itsdangerous/signer.py
+2026-08-02 14:34:46.423 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:34:55.616 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:34:55.616 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:35:02.598 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:35:02.603 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:35:02.811 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:35:02.812 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:35:02.813 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:35:02.813 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:35:02.813 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:35:02.813 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:35:02.813 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:35:02.859 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 14:35:02.859 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:35:02.859 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 14:36:01.878 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:36:11.190 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:36:11.191 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:36:17.232 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:36:17.234 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:36:17.426 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:36:17.426 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:36:17.427 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:36:17.427 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:36:17.427 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:36:17.427 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:36:17.427 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:36:17.473 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 14:36:17.473 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:36:17.474 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 14:39:29.127 | INFO     | backend.main:generate_tests:294 - Generating Tests: src/itsdangerous/signer.py
+2026-08-02 14:49:52.443 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:50:06.099 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:50:06.101 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:50:16.416 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:50:16.427 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:50:17.228 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:50:17.231 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:50:17.233 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:50:17.234 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:50:17.235 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:50:17.243 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:50:17.247 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:50:17.418 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 14:50:17.419 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:50:17.420 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 14:52:05.323 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:52:15.470 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:52:15.471 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:52:26.987 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:52:26.992 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:52:27.585 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:52:27.587 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:52:27.588 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:52:27.589 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:52:27.589 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:52:27.590 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:52:27.591 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:52:27.668 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 14:52:27.669 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:52:27.669 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 14:52:47.622 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:52:56.372 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:52:56.372 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:53:01.573 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:53:01.574 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:53:01.738 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:53:01.739 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:53:01.739 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:01.739 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:01.739 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:01.740 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:01.740 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:01.765 | INFO     | backend.main:startup:50 - Initializing Services...
+2026-08-02 14:53:01.765 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:53:01.766 | SUCCESS  | backend.main:startup:56 - Application Ready.
+2026-08-02 14:53:13.852 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:53:23.062 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:53:23.063 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:53:29.708 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:53:29.712 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:53:29.885 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:53:29.885 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:53:29.886 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:29.886 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:29.886 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:29.887 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:29.887 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:53:29.917 | INFO     | backend.main:startup:51 - Initializing Services...
+2026-08-02 14:53:29.917 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:53:29.917 | SUCCESS  | backend.main:startup:57 - Application Ready.
+2026-08-02 14:55:35.866 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:55:53.477 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:55:53.478 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:56:02.747 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:56:02.755 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:56:03.259 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:56:03.317 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:56:03.947 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:56:03.951 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:56:03.953 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:56:04.043 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:56:04.044 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:56:04.045 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:56:04.047 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:56:04.048 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:56:04.049 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:56:04.051 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:56:04.132 | INFO     | backend.main:startup:52 - Initializing Services...
+2026-08-02 14:56:04.144 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:56:04.149 | SUCCESS  | backend.main:startup:58 - Application Ready.
+2026-08-02 14:56:39.489 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:56:55.144 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:56:55.146 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:57:05.731 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:57:05.734 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:57:06.302 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:57:06.322 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:58:55.347 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:59:06.135 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:59:06.136 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 14:59:10.636 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 14:59:10.640 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 14:59:10.819 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 14:59:10.819 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:59:10.819 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:59:10.819 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:59:10.819 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:59:10.819 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:59:10.819 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 14:59:10.853 | INFO     | backend.main:startup:52 - Initializing Services...
+2026-08-02 14:59:10.853 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 14:59:10.853 | SUCCESS  | backend.main:startup:58 - Application Ready.
+2026-08-02 14:59:47.277 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 14:59:58.039 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 14:59:58.039 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:00:02.440 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:00:02.443 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:00:02.513 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:00:02.529 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:02.531 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:02.531 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:02.531 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:00:02.547 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:00:02.547 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:02.548 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:02.548 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:02.548 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:02.548 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:02.548 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:02.558 | INFO     | backend.main:startup:56 - Initializing Services...
+2026-08-02 15:00:02.558 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:02.558 | SUCCESS  | backend.main:startup:62 - Application Ready.
+2026-08-02 15:00:43.448 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:00:53.094 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:00:53.094 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:00:58.177 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:00:58.181 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:00:58.378 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:00:58.397 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:58.400 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:58.400 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:58.401 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:00:58.418 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:00:58.418 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:58.418 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:58.419 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:58.419 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:58.419 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:58.420 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:00:58.435 | INFO     | backend.main:startup:56 - Initializing Services...
+2026-08-02 15:00:58.435 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:00:58.435 | SUCCESS  | backend.main:startup:62 - Application Ready.
+2026-08-02 15:01:12.617 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:01:21.185 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:01:21.186 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:01:31.251 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:01:31.256 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:01:31.631 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:01:31.654 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:01:31.660 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:01:31.661 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:01:31.662 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:01:31.737 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:01:31.738 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:01:31.739 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:01:31.741 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:01:31.742 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:01:31.742 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:01:31.743 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:01:31.784 | INFO     | backend.main:startup:56 - Initializing Services...
+2026-08-02 15:01:31.785 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:01:31.785 | SUCCESS  | backend.main:startup:62 - Application Ready.
+2026-08-02 15:02:02.587 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:02:09.656 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:02:09.656 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:02:22.732 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:02:22.759 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:02:24.357 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:02:24.649 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:02:24.664 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:02:24.667 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:02:24.670 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:02:24.741 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:02:24.908 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:02:24.911 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:02:24.922 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:02:24.933 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:02:24.938 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:02:24.941 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:02:25.213 | INFO     | backend.main:startup:56 - Initializing Services...
+2026-08-02 15:02:25.217 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:02:25.222 | SUCCESS  | backend.main:startup:62 - Application Ready.
+2026-08-02 15:02:42.605 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:02:53.742 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:02:53.743 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:03:02.873 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:03:02.891 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:03:03.739 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:03:03.841 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:03:03.851 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:03:03.854 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:03:03.862 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:03:03.963 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:03:03.967 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:03:03.971 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:03:03.980 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:03:03.991 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:03:04.011 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:03:04.036 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:03:04.308 | INFO     | backend.main:startup:56 - Initializing Services...
+2026-08-02 15:03:04.317 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:03:04.334 | SUCCESS  | backend.main:startup:62 - Application Ready.
+2026-08-02 15:05:28.303 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:05:37.180 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:05:37.180 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:05:42.144 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:05:42.146 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:05:42.269 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:05:42.275 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:05:42.279 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.280 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.284 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:05:42.284 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.284 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:05:42.299 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:05:42.300 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:05:42.300 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.300 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.300 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.300 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.300 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:05:42.310 | INFO     | backend.main:startup:60 - Initializing Services...
+2026-08-02 15:05:42.310 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:05:42.310 | SUCCESS  | backend.main:startup:66 - Application Ready.
+2026-08-02 15:06:02.554 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:06:10.376 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:06:10.377 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:06:19.050 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:06:19.057 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:06:19.564 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:06:19.627 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:19.636 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.638 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.651 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:19.653 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.654 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:06:19.699 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:06:19.699 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:19.700 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.700 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.700 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.701 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.701 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:19.752 | INFO     | backend.main:startup:60 - Initializing Services...
+2026-08-02 15:06:19.753 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:19.754 | SUCCESS  | backend.main:startup:66 - Application Ready.
+2026-08-02 15:06:38.040 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:06:46.663 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:06:46.663 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:06:51.475 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:06:51.490 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:06:52.135 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:06:52.204 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:52.213 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.213 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.226 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:52.232 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.234 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:06:52.288 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:06:52.288 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:52.289 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.289 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.290 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:06:52.335 | INFO     | backend.main:startup:60 - Initializing Services...
+2026-08-02 15:06:52.336 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:06:52.336 | SUCCESS  | backend.main:startup:66 - Application Ready.
+2026-08-02 15:07:15.435 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:07:28.694 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:07:28.694 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:07:43.210 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:07:43.215 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:07:43.405 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:07:43.428 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:07:43.431 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.431 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.433 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:07:43.434 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.434 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:07:43.453 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:07:43.453 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:07:43.453 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.453 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.454 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.454 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.454 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:07:43.466 | INFO     | backend.main:startup:60 - Initializing Services...
+2026-08-02 15:07:43.467 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:07:43.467 | SUCCESS  | backend.main:startup:66 - Application Ready.
+2026-08-02 15:07:56.147 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:08:09.325 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:08:09.325 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:08:15.026 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:08:15.029 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:08:15.447 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:08:15.475 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:15.481 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.482 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.506 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.514 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.527 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.537 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:15.538 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.539 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:08:15.591 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:08:15.592 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:15.592 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.593 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.593 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.593 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.593 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:15.622 | INFO     | backend.main:startup:68 - Initializing Services...
+2026-08-02 15:08:15.622 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:15.622 | SUCCESS  | backend.main:startup:74 - Application Ready.
+2026-08-02 15:08:26.834 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:08:35.858 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:08:35.858 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:08:41.817 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:08:41.821 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:08:42.323 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:08:42.341 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:42.358 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.360 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.381 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.392 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.406 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.412 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:42.413 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.415 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:08:42.484 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:08:42.485 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:42.486 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.487 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.487 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.488 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.489 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:08:42.524 | INFO     | backend.main:startup:68 - Initializing Services...
+2026-08-02 15:08:42.525 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:08:42.526 | SUCCESS  | backend.main:startup:74 - Application Ready.
+2026-08-02 15:09:12.640 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:09:22.705 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:09:22.706 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:09:30.404 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:09:30.405 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:09:30.654 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:09:30.662 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:09:30.673 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.679 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.760 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.805 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.855 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.880 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:09:30.886 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.896 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:09:30.983 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:09:30.984 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:09:30.985 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.985 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.986 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.987 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:30.987 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:09:31.012 | INFO     | backend.main:startup:68 - Initializing Services...
+2026-08-02 15:09:31.013 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:09:31.013 | SUCCESS  | backend.main:startup:74 - Application Ready.
+2026-08-02 15:13:22.511 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:13:37.990 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:13:37.991 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:13:47.126 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:13:47.140 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:13:47.720 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:13:47.798 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:13:47.833 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:13:47.834 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:13:47.847 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:13:47.858 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:13:47.878 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:13:47.909 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 15:13:47.910 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:13:47.911 | SUCCESS  | backend.main:startup:50 - Application Ready.
+2026-08-02 15:14:32.499 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 15:14:44.694 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 15:14:44.694 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 15:14:48.044 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 15:14:48.044 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 15:14:48.088 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 15:14:48.091 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:14:48.095 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:14:48.095 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:14:48.100 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:14:48.103 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:14:48.106 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 15:14:48.109 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 15:14:48.109 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 15:14:48.109 | SUCCESS  | backend.main:startup:50 - Application Ready.
+2026-08-02 15:15:13.868 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-02 19:27:06.700 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 19:27:14.675 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 19:27:14.675 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 19:27:21.648 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 19:27:21.651 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 19:27:21.807 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 19:27:21.824 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 19:27:21.831 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 19:27:21.831 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 19:27:21.839 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 19:27:21.844 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 19:27:21.849 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 19:27:21.861 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 19:27:21.862 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 19:27:21.862 | SUCCESS  | backend.main:startup:50 - Application Ready.
+2026-08-02 19:27:50.302 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-02 19:29:50.354 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/pallets/click
+2026-08-02 19:29:50.356 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-02 19:29:50.359 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/pallets/click
+2026-08-02 19:29:55.276 | SUCCESS  | backend.services.github_service:clone_repository:30 - Repository cloned successfully.
+2026-08-02 19:29:55.297 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\click
+2026-08-02 19:29:57.372 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 24 repository files loaded.
+2026-08-02 19:29:57.375 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-02 19:29:57.440 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 708 chunks created.
+2026-08-02 19:29:57.442 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 19:29:57.442 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-02 19:34:24.643 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-02 19:34:24.646 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\click
+2026-08-02 19:34:24.667 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-02 19:34:24.669 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-02 23:00:45.351 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 23:00:53.473 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 23:00:53.473 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 23:01:01.779 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 23:01:01.791 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 23:01:02.601 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 23:01:02.649 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:01:02.663 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:02.664 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:02.676 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:02.684 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:02.698 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:02.745 | INFO     | backend.main:startup:43 - Initializing Services...
+2026-08-02 23:01:02.746 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:01:02.748 | SUCCESS  | backend.main:startup:50 - Application Ready.
+2026-08-02 23:01:34.804 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 23:01:43.445 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 23:01:43.446 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 23:01:52.578 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 23:01:52.586 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 23:01:53.102 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 23:01:53.154 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:01:53.170 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:53.171 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:53.184 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:53.196 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:53.207 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:01:53.239 | INFO     | backend.main:startup:57 - Initializing Services...
+2026-08-02 23:01:53.240 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:01:53.242 | SUCCESS  | backend.main:startup:63 - Application Ready.
+2026-08-02 23:10:38.215 | INFO     | backend.api.search:search_code:23 - Searching 'who is singer'
+2026-08-02 23:10:38.216 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\itsdangerous
+2026-08-02 23:10:38.305 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 23:13:31.136 | INFO     | backend.api.ask:ask:23 - Repository: itsdangerous
+2026-08-02 23:13:31.137 | INFO     | backend.api.ask:ask:27 - Question: how does itsdangerous work
+2026-08-02 23:13:31.139 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\itsdangerous
+2026-08-02 23:13:31.143 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 23:13:31.161 | INFO     | backend.services.vector_store:search:53 - Searching: how does itsdangerous work
+2026-08-02 23:13:31.262 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-08-02 23:14:45.370 | INFO     | backend.api.explain:explain_file:32 - Explaining file: src/itsdangerous/signer.py
+2026-08-02 23:50:34.196 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-02 23:50:44.336 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-02 23:50:44.336 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-02 23:50:51.718 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-02 23:50:51.726 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-02 23:50:52.042 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-02 23:50:52.058 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:50:52.069 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:50:52.069 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:50:52.078 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:50:52.085 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:50:52.092 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-02 23:50:52.104 | INFO     | backend.main:startup:57 - Initializing Services...
+2026-08-02 23:50:52.105 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:50:52.105 | SUCCESS  | backend.main:startup:63 - Application Ready.
+2026-08-02 23:51:03.867 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-02 23:51:31.929 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/pallets/click
+2026-08-02 23:51:31.930 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-02 23:51:31.931 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: click
+2026-08-02 23:51:31.931 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\click
+2026-08-02 23:51:32.017 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 24 repository files loaded.
+2026-08-02 23:51:32.019 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-02 23:51:32.054 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 708 chunks created.
+2026-08-02 23:51:32.054 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:51:32.056 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-02 23:55:17.944 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-02 23:55:17.946 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\click
+2026-08-02 23:55:17.975 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-02 23:55:17.980 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-02 23:58:02.937 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/pallets/click
+2026-08-02 23:58:02.938 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-02 23:58:02.938 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: click
+2026-08-02 23:58:02.939 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\click
+2026-08-02 23:58:03.022 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 24 repository files loaded.
+2026-08-02 23:58:03.023 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-02 23:58:03.053 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 708 chunks created.
+2026-08-02 23:58:03.053 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-02 23:58:03.053 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-03 00:01:39.854 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-03 00:01:39.856 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\click
+2026-08-03 00:01:39.869 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-03 00:01:39.870 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-03 00:03:00.343 | INFO     | backend.api.explain:explain_file:32 - Explaining file: src/click/core.py
+2026-08-03 00:04:11.494 | INFO     | backend.api.explain:explain_file:32 - Explaining file: src/click/core.py
+2026-08-03 00:07:05.815 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-03 00:07:18.117 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-03 00:07:18.119 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-03 00:07:28.753 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-03 00:07:28.760 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-03 00:07:29.116 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-03 00:07:29.156 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 00:07:29.177 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 00:07:29.178 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 00:07:29.223 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 00:07:29.235 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 00:07:29.258 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 00:07:29.320 | INFO     | backend.main:startup:57 - Initializing Services...
+2026-08-03 00:07:29.329 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 00:07:29.336 | SUCCESS  | backend.main:startup:63 - Application Ready.
+2026-08-03 00:08:35.953 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-03 00:19:21.352 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/garbej_system.
+2026-08-03 00:19:21.360 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-03 00:19:21.365 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/garbej_system.
+2026-08-03 00:19:27.396 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/garbej_system
+2026-08-03 00:19:27.397 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-03 00:19:27.399 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/garbej_system
+2026-08-03 00:19:37.155 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/garbej_system.
+2026-08-03 00:19:37.156 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-03 00:19:37.213 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/garbej_system.
+2026-08-03 00:20:27.067 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/fair-income-prediction
+2026-08-03 00:20:27.067 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-03 00:20:27.068 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/fair-income-prediction
+2026-08-03 00:21:11.244 | SUCCESS  | backend.services.github_service:clone_repository:30 - Repository cloned successfully.
+2026-08-03 00:21:11.250 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\fair-income-prediction
+2026-08-03 00:21:11.914 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 3 repository files loaded.
+2026-08-03 00:21:11.922 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-03 00:21:11.952 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 12 chunks created.
+2026-08-03 00:21:11.964 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 00:21:11.983 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-03 00:21:19.750 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-03 00:21:19.753 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\fair-income-prediction
+2026-08-03 00:21:19.762 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-03 00:21:19.762 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-03 00:24:55.607 | INFO     | backend.api.explain:explain_file:32 - Explaining file: Unbaised.py
+2026-08-03 00:29:48.380 | INFO     | backend.api.summary:repository_summary_api:25 - Generating Summary: fair-income-prediction
+2026-08-03 00:29:55.251 | INFO     | backend.api.summary:repository_summary_api:25 - Generating Summary: fair-income-prediction
+2026-08-03 00:31:09.792 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: fair-income-prediction
+2026-08-03 22:18:12.555 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-03 22:18:23.668 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-03 22:18:23.669 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-03 22:18:38.297 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-03 22:18:38.313 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-03 22:18:39.549 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-03 22:18:39.764 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 22:18:39.810 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:18:39.810 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:18:39.851 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:18:39.875 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:18:39.907 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:18:40.020 | INFO     | backend.main:startup:57 - Initializing Services...
+2026-08-03 22:18:40.022 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 22:18:40.023 | SUCCESS  | backend.main:startup:63 - Application Ready.
+2026-08-03 22:19:23.234 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/movie_app
+2026-08-03 22:19:23.236 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-03 22:19:23.242 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/movie_app
+2026-08-03 22:19:25.956 | SUCCESS  | backend.services.github_service:clone_repository:30 - Repository cloned successfully.
+2026-08-03 22:19:25.964 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\movie_app
+2026-08-03 22:19:26.315 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 3 repository files loaded.
+2026-08-03 22:19:26.327 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-03 22:19:26.338 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 8 chunks created.
+2026-08-03 22:19:26.339 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 22:19:26.341 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-03 22:19:32.795 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-03 22:19:32.798 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\movie_app
+2026-08-03 22:19:32.811 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-03 22:19:32.817 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-03 22:19:41.092 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: movie_app
+2026-08-03 22:22:34.664 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: movie_app
+2026-08-03 22:28:17.716 | INFO     | backend.api.explain:explain_file:32 - Explaining file: movie_recomdation.py
+2026-08-03 22:32:27.214 | INFO     | backend.api.explain:explain_file:32 - Explaining file: def recommend(movie):     dataset['title_clean'] = dataset['title'].str.lower().str.replace(" ", "").str.replace("-", "")      movie = movie.lower().replace(" ", "").replace("-", "")      if movie not in dataset['title_clean'].values:         print("❌ Movie not found in dataset")         return      index = dataset[dataset['title_clean'] == movie].index[0]      distances = sorted(         list(enumerate(similarity[index])),         reverse=True,         key=lambda x: x[1]     )      print("🎬 Recommended movies:")     for i in distances[1:6]:         print(dataset.iloc[i[0]].title)           print("here recomndede movie.......") recommend(movie)
+2026-08-03 22:34:45.689 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-03 22:34:55.393 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-03 22:34:55.394 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-03 22:35:01.088 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-03 22:35:01.088 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-03 22:35:01.248 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-03 22:35:01.270 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 22:35:01.276 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:35:01.276 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:35:01.281 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:35:01.286 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:35:01.291 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-03 22:35:01.296 | INFO     | backend.main:startup:57 - Initializing Services...
+2026-08-03 22:35:01.297 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 22:35:01.297 | SUCCESS  | backend.main:startup:63 - Application Ready.
+2026-08-03 22:35:13.780 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-03 22:35:17.714 | INFO     | backend.api.explain:explain_file:32 - Explaining file: def recommend(movie):     dataset['title_clean'] = dataset['title'].str.lower().str.replace(" ", "").str.replace("-", "")      movie = movie.lower().replace(" ", "").replace("-", "")      if movie not in dataset['title_clean'].values:         print("❌ Movie not found in dataset")         return      index = dataset[dataset['title_clean'] == movie].index[0]      distances = sorted(         list(enumerate(similarity[index])),         reverse=True,         key=lambda x: x[1]     )      print("🎬 Recommended movies:")     for i in distances[1:6]:         print(dataset.iloc[i[0]].title)           print("here recomndede movie.......") recommend(movie)
+2026-08-03 22:35:18.387 | INFO     | backend.api.explain:explain_file:32 - Explaining file: def recommend(movie):     dataset['title_clean'] = dataset['title'].str.lower().str.replace(" ", "").str.replace("-", "")      movie = movie.lower().replace(" ", "").replace("-", "")      if movie not in dataset['title_clean'].values:         print("❌ Movie not found in dataset")         return      index = dataset[dataset['title_clean'] == movie].index[0]      distances = sorted(         list(enumerate(similarity[index])),         reverse=True,         key=lambda x: x[1]     )      print("🎬 Recommended movies:")     for i in distances[1:6]:         print(dataset.iloc[i[0]].title)           print("here recomndede movie.......") recommend(movie)
+2026-08-03 22:35:41.835 | INFO     | backend.api.explain:explain_file:32 - Explaining file: README.md
+2026-08-03 22:37:43.982 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/Dynamic-Price-Prediction
+2026-08-03 22:37:43.983 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-03 22:37:44.017 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/Dynamic-Price-Prediction
+2026-08-03 22:37:46.010 | SUCCESS  | backend.services.github_service:clone_repository:30 - Repository cloned successfully.
+2026-08-03 22:37:46.019 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\Dynamic-Price-Prediction
+2026-08-03 22:37:46.398 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 4 repository files loaded.
+2026-08-03 22:37:46.421 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-03 22:37:46.434 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 19 chunks created.
+2026-08-03 22:37:46.450 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-03 22:37:46.471 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-03 22:38:02.634 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-03 22:38:02.638 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\Dynamic-Price-Prediction
+2026-08-03 22:38:02.646 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-03 22:38:02.652 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-03 22:38:39.480 | INFO     | backend.api.search:search_code:23 - Searching 'what is in this project'
+2026-08-03 22:38:39.482 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\Dynamic-Price-Prediction
+2026-08-03 22:38:39.588 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-03 22:39:04.533 | INFO     | backend.api.ask:ask:23 - Repository: Dynamic-Price-Prediction
+2026-08-03 22:39:04.533 | INFO     | backend.api.ask:ask:27 - Question: what is in this project
+2026-08-03 22:39:04.534 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\Dynamic-Price-Prediction
+2026-08-03 22:39:04.538 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-03 22:39:04.543 | INFO     | backend.services.vector_store:search:53 - Searching: what is in this project
+2026-08-03 22:39:04.643 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-08-03 22:47:03.363 | INFO     | backend.api.ask:ask:23 - Repository: Dynamic-Price-Prediction
+2026-08-03 22:47:03.363 | INFO     | backend.api.ask:ask:27 - Question: is there any bug in this code
+2026-08-03 22:47:03.363 | INFO     | backend.services.vector_store:search:53 - Searching: is there any bug in this code
+2026-08-03 22:47:03.611 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-08-03 22:47:38.738 | INFO     | backend.api.ask:ask:23 - Repository: Dynamic-Price-Prediction
+2026-08-03 22:47:38.738 | INFO     | backend.api.ask:ask:27 - Question: import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+from sklearn.metrics import mean_squared_error, r2_score
+
+datasheet=pd.read_csv(r"c:\Users\kumar\OneDrive\Desktop\Daatasheet\dynamic_pricing.csv")
+print(datasheet.head(10))
+print("\n")
+print(datasheet.shape)
+
+missing=datasheet.isnull().sum()
+print(missing)
+
+print(datasheet.info())
+print(datasheet.describe())
+
+def add_features(df):
+    df = df.copy()
+    df['riders_per_driver'] = df['Number_of_Riders'] / (df['Number_of_Drivers'] + 1)
+    df['past_ride_ratio'] = df['Number_of_Past_Rides'] / (df['Number_of_Riders'] + 1)
+    return df
+
+datasheet = add_features(datasheet)
+
+categorical_cols = ["Location_Category","Customer_Loyalty_Status","Time_of_Booking","Vehicle_Type"]
+for col in categorical_cols:
+    datasheet[col] = datasheet[col].str.lower()
+
+from sklearn.preprocessing import LabelEncoder
+
+le_location = LabelEncoder().fit(datasheet["Location_Category"])
+le_loyalty = LabelEncoder().fit(datasheet["Customer_Loyalty_Status"])
+le_time = LabelEncoder().fit(datasheet["Time_of_Booking"])
+le_vehicle = LabelEncoder().fit(datasheet["Vehicle_Type"])
+
+datasheet["Location_Category"] = le_location.transform(datasheet["Location_Category"])
+datasheet["Customer_Loyalty_Status"] = le_loyalty.transform(datasheet["Customer_Loyalty_Status"])
+datasheet["Time_of_Booking"] = le_time.transform(datasheet["Time_of_Booking"])
+datasheet["Vehicle_Type"] = le_vehicle.transform(datasheet["Vehicle_Type"])
+
+
+print(datasheet.head(10))
+print(datasheet.info())
+
+x = datasheet.drop("Historical_Cost_of_Ride", axis=1)
+y=datasheet["Historical_Cost_of_Ride"]
+
+from sklearn.model_selection import train_test_split
+x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.25,random_state=40)
+
+from sklearn.preprocessing import StandardScaler
+scaler=StandardScaler()
+ra_x=scaler.fit_transform(x_train)
+ra_xt=scaler.transform(x_test)
+
+from sklearn.linear_model import LinearRegression
+lr=LinearRegression()
+lr.fit(x_train,y_train)
+print("Accuracy in liner regression..:",lr.score(x_test,y_test)*100,"%")
+lr_p=lr.predict(x_test)
+
+from sklearn.ensemble import RandomForestRegressor
+ra=RandomForestRegressor(n_estimators=100, random_state=42)
+ra.fit(x_train,y_train)
+ra_p=ra.predict(x_test)
+print("Accuracy in liner Random Forest.:",ra.score(x_test,y_test)*100,"%")
+
+from sklearn.tree import plot_tree
+
+from xgboost import XGBRegressor
+xg=XGBRegressor(n_estimators=100, random_state=42, eval_metric='rmse')
+xg.fit(x_train,y_train)
+xg_p=xg.predict(x_test)
+print("Accuracy in Xgboost..:",xg.score(x_test,y_test)*100,"%")
+
+a=int(input("Enter the Number_of_Riders:"))
+b=int(input("Enter the Number_of_Drivers "))
+c=input("Enter the Location_Category:").strip().lower()
+d=input("Enter the Customer_Loyalty_Status:").strip().lower()
+e=int(input("Enter the  Number_of_Past_Rides:"))
+f=float(input("Enter the  Average_Ratings:"))
+g=input("Enter the Time_of_Booking:").strip().lower()
+h=input("Enter the Vehicle_Type:").strip().lower()
+i=int(input("Enter the Expected_Ride_Duration:"))
+
+c1 = le_location.transform([c])[0]
+d1 = le_loyalty.transform([d])[0]
+g1 = le_time.transform([g])[0]
+h1 = le_vehicle.transform([h])[0]
+
+
+user_input=pd.DataFrame([[a,b,c1,d1,e,f,g1,h1,i]],columns=["Number_of_Riders","Number_of_Drivers","Location_Category","Customer_Loyalty_Status","Number_of_Past_Rides","Average_Ratings","Time_of_Booking","Vehicle_Type","Expected_Ride_Duration"])
+
+user_input = add_features(user_input)
+
+user_input_scaled = scaler.transform(user_input[x_train.columns])
+
+pred=lr.predict(user_input_scaled)
+pred1=ra.predict(user_input)
+pred2=xg.predict(user_input)
+print("\n")
+
+print("--- Predicted Historical Cost of Ride ---")
+print("\n")
+print("Predicticted Historical_Cost_of_Ride in Lr:",pred)
+print("\n")
+print("Predicted Historical_Cost_of_Ride in Random forest:",pred1)
+print("\n")
+print("Predicted Historical_Cost_of_Ride in Xgboost:",pred2)
+print("\n")
+
+print("Mean_square_error lr:",mean_squared_error(y_test,lr_p)*100,"%")
+print("R2_square error in in lr",r2_score(y_test,lr_p)*100,"%")
+
+print("Mean_square_error Forest:",mean_squared_error(y_test,ra_p)*100,"%")
+print("R2_square error in in forest",r2_score(y_test,ra_p)*100,"%")
+
+print("Mean_square_error Xgboost:",mean_squared_error(y_test,xg_p)*100,"%")
+print("R2_square error in in xgboost",r2_score(y_test,xg_p)*100,"%")
+
+
+lp = r2_score(y_test, lr_p)
+rp = r2_score(y_test, ra_p)
+xp = r2_score(y_test, xg_p)
+
+
+models = ['Linear Regression', 'Random Forest', 'XGBoost']
+r2_scores = [lp, rp, xp]
+
+plt.figure(figsize=(8,5))
+sns.barplot(x=models, y=r2_scores, palette='viridis')
+plt.title("Model Performance Comparison (R² Score)", fontsize=14)
+plt.ylabel("R² Score")
+plt.xlabel("Models")
+plt.ylim(0, 1)
+for i, v in enumerate(r2_scores):
+    plt.text(i, v + 0.01, f"{v:.3f}", ha='center', fontsize=10)
+plt.show()
+
+
+plt.figure(figsize=(8,5))
+sns.histplot(y_test, color='blue', label='Actual Values', kde=True)
+sns.histplot(xg_p, color='red', label='Predicted (XGBoost)', kde=True)
+plt.title("Actual vs Predicted Ride Cost Distribution")
+plt.legend()
+plt.show()
+
+import joblib
+
+
+
+joblib.dump(lr, "linear_dynamic.pkl")
+joblib.dump(ra, "forest_dynamic.pkl")
+joblib.dump(xg, "xgb_dynamic.pkl")
+joblib.dump(scaler, "scaler_dynamic.pkl")
+
+joblib.dump(le_location, "le_location.pkl")
+joblib.dump(le_loyalty, "le_loyalty.pkl")
+joblib.dump(le_time, "le_time.pkl")
+joblib.dump(le_vehicle, "le_vehicle.pkl")
+
+   this is code now say
+2026-08-03 22:47:38.741 | INFO     | backend.services.vector_store:search:53 - Searching: import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+from sklearn.metrics import mean_squared_error, r2_score
+
+datasheet=pd.read_csv(r"c:\Users\kumar\OneDrive\Desktop\Daatasheet\dynamic_pricing.csv")
+print(datasheet.head(10))
+print("\n")
+print(datasheet.shape)
+
+missing=datasheet.isnull().sum()
+print(missing)
+
+print(datasheet.info())
+print(datasheet.describe())
+
+def add_features(df):
+    df = df.copy()
+    df['riders_per_driver'] = df['Number_of_Riders'] / (df['Number_of_Drivers'] + 1)
+    df['past_ride_ratio'] = df['Number_of_Past_Rides'] / (df['Number_of_Riders'] + 1)
+    return df
+
+datasheet = add_features(datasheet)
+
+categorical_cols = ["Location_Category","Customer_Loyalty_Status","Time_of_Booking","Vehicle_Type"]
+for col in categorical_cols:
+    datasheet[col] = datasheet[col].str.lower()
+
+from sklearn.preprocessing import LabelEncoder
+
+le_location = LabelEncoder().fit(datasheet["Location_Category"])
+le_loyalty = LabelEncoder().fit(datasheet["Customer_Loyalty_Status"])
+le_time = LabelEncoder().fit(datasheet["Time_of_Booking"])
+le_vehicle = LabelEncoder().fit(datasheet["Vehicle_Type"])
+
+datasheet["Location_Category"] = le_location.transform(datasheet["Location_Category"])
+datasheet["Customer_Loyalty_Status"] = le_loyalty.transform(datasheet["Customer_Loyalty_Status"])
+datasheet["Time_of_Booking"] = le_time.transform(datasheet["Time_of_Booking"])
+datasheet["Vehicle_Type"] = le_vehicle.transform(datasheet["Vehicle_Type"])
+
+
+print(datasheet.head(10))
+print(datasheet.info())
+
+x = datasheet.drop("Historical_Cost_of_Ride", axis=1)
+y=datasheet["Historical_Cost_of_Ride"]
+
+from sklearn.model_selection import train_test_split
+x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.25,random_state=40)
+
+from sklearn.preprocessing import StandardScaler
+scaler=StandardScaler()
+ra_x=scaler.fit_transform(x_train)
+ra_xt=scaler.transform(x_test)
+
+from sklearn.linear_model import LinearRegression
+lr=LinearRegression()
+lr.fit(x_train,y_train)
+print("Accuracy in liner regression..:",lr.score(x_test,y_test)*100,"%")
+lr_p=lr.predict(x_test)
+
+from sklearn.ensemble import RandomForestRegressor
+ra=RandomForestRegressor(n_estimators=100, random_state=42)
+ra.fit(x_train,y_train)
+ra_p=ra.predict(x_test)
+print("Accuracy in liner Random Forest.:",ra.score(x_test,y_test)*100,"%")
+
+from sklearn.tree import plot_tree
+
+from xgboost import XGBRegressor
+xg=XGBRegressor(n_estimators=100, random_state=42, eval_metric='rmse')
+xg.fit(x_train,y_train)
+xg_p=xg.predict(x_test)
+print("Accuracy in Xgboost..:",xg.score(x_test,y_test)*100,"%")
+
+a=int(input("Enter the Number_of_Riders:"))
+b=int(input("Enter the Number_of_Drivers "))
+c=input("Enter the Location_Category:").strip().lower()
+d=input("Enter the Customer_Loyalty_Status:").strip().lower()
+e=int(input("Enter the  Number_of_Past_Rides:"))
+f=float(input("Enter the  Average_Ratings:"))
+g=input("Enter the Time_of_Booking:").strip().lower()
+h=input("Enter the Vehicle_Type:").strip().lower()
+i=int(input("Enter the Expected_Ride_Duration:"))
+
+c1 = le_location.transform([c])[0]
+d1 = le_loyalty.transform([d])[0]
+g1 = le_time.transform([g])[0]
+h1 = le_vehicle.transform([h])[0]
+
+
+user_input=pd.DataFrame([[a,b,c1,d1,e,f,g1,h1,i]],columns=["Number_of_Riders","Number_of_Drivers","Location_Category","Customer_Loyalty_Status","Number_of_Past_Rides","Average_Ratings","Time_of_Booking","Vehicle_Type","Expected_Ride_Duration"])
+
+user_input = add_features(user_input)
+
+user_input_scaled = scaler.transform(user_input[x_train.columns])
+
+pred=lr.predict(user_input_scaled)
+pred1=ra.predict(user_input)
+pred2=xg.predict(user_input)
+print("\n")
+
+print("--- Predicted Historical Cost of Ride ---")
+print("\n")
+print("Predicticted Historical_Cost_of_Ride in Lr:",pred)
+print("\n")
+print("Predicted Historical_Cost_of_Ride in Random forest:",pred1)
+print("\n")
+print("Predicted Historical_Cost_of_Ride in Xgboost:",pred2)
+print("\n")
+
+print("Mean_square_error lr:",mean_squared_error(y_test,lr_p)*100,"%")
+print("R2_square error in in lr",r2_score(y_test,lr_p)*100,"%")
+
+print("Mean_square_error Forest:",mean_squared_error(y_test,ra_p)*100,"%")
+print("R2_square error in in forest",r2_score(y_test,ra_p)*100,"%")
+
+print("Mean_square_error Xgboost:",mean_squared_error(y_test,xg_p)*100,"%")
+print("R2_square error in in xgboost",r2_score(y_test,xg_p)*100,"%")
+
+
+lp = r2_score(y_test, lr_p)
+rp = r2_score(y_test, ra_p)
+xp = r2_score(y_test, xg_p)
+
+
+models = ['Linear Regression', 'Random Forest', 'XGBoost']
+r2_scores = [lp, rp, xp]
+
+plt.figure(figsize=(8,5))
+sns.barplot(x=models, y=r2_scores, palette='viridis')
+plt.title("Model Performance Comparison (R² Score)", fontsize=14)
+plt.ylabel("R² Score")
+plt.xlabel("Models")
+plt.ylim(0, 1)
+for i, v in enumerate(r2_scores):
+    plt.text(i, v + 0.01, f"{v:.3f}", ha='center', fontsize=10)
+plt.show()
+
+
+plt.figure(figsize=(8,5))
+sns.histplot(y_test, color='blue', label='Actual Values', kde=True)
+sns.histplot(xg_p, color='red', label='Predicted (XGBoost)', kde=True)
+plt.title("Actual vs Predicted Ride Cost Distribution")
+plt.legend()
+plt.show()
+
+import joblib
+
+
+
+joblib.dump(lr, "linear_dynamic.pkl")
+joblib.dump(ra, "forest_dynamic.pkl")
+joblib.dump(xg, "xgb_dynamic.pkl")
+joblib.dump(scaler, "scaler_dynamic.pkl")
+
+joblib.dump(le_location, "le_location.pkl")
+joblib.dump(le_loyalty, "le_loyalty.pkl")
+joblib.dump(le_time, "le_time.pkl")
+joblib.dump(le_vehicle, "le_vehicle.pkl")
+
+   this is code now say
+2026-08-03 22:47:40.171 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-08-03 22:49:05.922 | INFO     | backend.api.explain:explain_file:32 - Explaining file: dynamic.py
+2026-08-03 22:58:05.736 | INFO     | backend.api.explain:explain_file:32 - Explaining file: dynamic.py
+2026-08-04 01:02:51.590 | INFO     | backend.api.explain:explain_file:32 - Explaining file: dynamic_app.py
+2026-08-04 01:09:27.717 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: Dynamic-Price-Prediction
+2026-08-04 01:12:10.210 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/-Diabetes-Prediction-System
+2026-08-04 01:12:10.214 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-04 01:12:10.260 | INFO     | backend.services.github_service:clone_repository:23 - Cloning https://github.com/kumaradityar194-crypto/-Diabetes-Prediction-System
+2026-08-04 01:12:14.544 | SUCCESS  | backend.services.github_service:clone_repository:30 - Repository cloned successfully.
+2026-08-04 01:12:14.548 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\-Diabetes-Prediction-System
+2026-08-04 01:12:14.707 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 3 repository files loaded.
+2026-08-04 01:12:14.713 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-04 01:12:14.724 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 9 chunks created.
+2026-08-04 01:12:14.731 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-04 01:12:14.733 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-04 01:12:21.269 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-04 01:12:21.272 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\-Diabetes-Prediction-System
+2026-08-04 01:12:21.296 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-04 01:12:21.314 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-04 01:12:42.254 | INFO     | backend.api.explain:explain_file:32 - Explaining file: README.md
+2026-08-04 01:15:55.008 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: -Diabetes-Prediction-System
+2026-08-04 01:19:27.600 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/fair-income-prediction
+2026-08-04 01:19:27.600 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-04 01:19:27.602 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: fair-income-prediction
+2026-08-04 01:19:27.603 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\fair-income-prediction
+2026-08-04 01:19:27.766 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 3 repository files loaded.
+2026-08-04 01:19:27.772 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-04 01:19:27.785 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 12 chunks created.
+2026-08-04 01:19:27.787 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-04 01:19:27.788 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-04 01:19:36.423 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-04 01:19:36.428 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\fair-income-prediction
+2026-08-04 01:19:36.447 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-04 01:19:36.450 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-04 01:31:24.559 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: fair-income-prediction
+2026-08-04 01:34:35.695 | INFO     | backend.api.tests:generate_tests:26 - Generating Tests: Unbaised.py
+2026-08-04 20:06:30.058 | INFO     | backend.services.embedding_service:load:26 - Loading HuggingFace Embedding Model...
+2026-08-04 20:06:39.703 | SUCCESS  | backend.services.embedding_service:load:36 - HuggingFace model loaded.
+2026-08-04 20:06:39.704 | INFO     | backend.services.llm_service:load:28 - Loading Local Qwen Model...
+2026-08-04 20:06:53.297 | SUCCESS  | backend.services.llm_service:load:52 - Local Qwen Loaded Successfully! (cuda:0)
+2026-08-04 20:06:53.325 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\langchain
+2026-08-04 20:06:55.484 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-04 20:06:55.565 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-04 20:06:55.603 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-04 20:06:55.604 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-04 20:06:55.630 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-04 20:06:55.660 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-04 20:06:55.686 | INFO     | backend.services.llm_service:load:25 - Local Qwen already loaded.
+2026-08-04 20:06:55.756 | INFO     | backend.main:startup:57 - Initializing Services...
+2026-08-04 20:06:55.757 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-04 20:06:55.758 | SUCCESS  | backend.main:startup:63 - Application Ready.
+2026-08-04 20:07:03.477 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-04 20:07:30.494 | INFO     | backend.api.health:home:14 - Health endpoint called
+2026-08-04 20:08:00.722 | INFO     | backend.api.index:index_repository:26 - Indexing: https://github.com/kumaradityar194-crypto/fair-income-prediction
+2026-08-04 20:08:00.725 | INFO     | backend.services.indexing_service:index_repository:23 - Starting Repository Indexing...
+2026-08-04 20:08:00.732 | INFO     | backend.services.github_service:clone_repository:20 - Repository already exists: fair-income-prediction
+2026-08-04 20:08:00.735 | INFO     | backend.services.repository_loader:load_repository:59 - Loading repository: repositories\fair-income-prediction
+2026-08-04 20:08:00.961 | SUCCESS  | backend.services.repository_loader:load_repository:105 - 3 repository files loaded.
+2026-08-04 20:08:00.977 | INFO     | backend.services.text_splitter:split_documents:20 - Splitting documents into chunks...
+2026-08-04 20:08:01.014 | SUCCESS  | backend.services.text_splitter:split_documents:35 - 12 chunks created.
+2026-08-04 20:08:01.024 | INFO     | backend.services.embedding_service:load:21 - Using Cached Embedding Model.
+2026-08-04 20:08:01.036 | INFO     | backend.services.vector_store:create:13 - Creating FAISS Vector Store...
+2026-08-04 20:08:10.384 | SUCCESS  | backend.services.vector_store:create:20 - FAISS Vector Store Created.
+2026-08-04 20:08:10.386 | INFO     | backend.services.vector_store:save:29 - Saving Vector Store to embeddings\fair-income-prediction
+2026-08-04 20:08:10.394 | SUCCESS  | backend.services.vector_store:save:33 - Vector Store Saved.
+2026-08-04 20:08:10.397 | SUCCESS  | backend.services.indexing_service:index_repository:85 - Repository Indexed Successfully!
+2026-08-04 20:08:32.894 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: fair-income-prediction
+2026-08-04 20:12:13.426 | INFO     | backend.api.search:search_code:23 - Searching 'what's inside code'
+2026-08-04 20:12:13.428 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\fair-income-prediction
+2026-08-04 20:12:13.580 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-04 20:13:29.215 | INFO     | backend.api.explain:explain_file:32 - Explaining file: Unbaised.py
+2026-08-04 20:16:23.178 | INFO     | backend.api.summary:repository_summary_api:25 - Generating Summary: fair-income-prediction
+2026-08-04 20:16:45.436 | INFO     | backend.api.summary:repository_summary_api:25 - Generating Summary: fair-income-prediction
+2026-08-04 20:18:57.540 | INFO     | backend.api.tests:generate_tests:26 - Generating Tests: un_ap.py
+2026-08-04 20:22:08.547 | INFO     | backend.api.review:review_repository:25 - Reviewing Repository: fair-income-prediction
+2026-08-04 20:23:41.606 | INFO     | backend.api.ask:ask:23 - Repository: fair-income-prediction
+2026-08-04 20:23:41.609 | INFO     | backend.api.ask:ask:27 - Question: what is code
+2026-08-04 20:23:41.614 | INFO     | backend.services.vector_store:load:38 - Loading Vector Store from embeddings\fair-income-prediction
+2026-08-04 20:23:41.670 | SUCCESS  | backend.services.vector_store:load:46 - Vector Store Loaded.
+2026-08-04 20:23:41.696 | INFO     | backend.services.vector_store:search:53 - Searching: what is code
+2026-08-04 20:23:41.909 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
+2026-08-04 20:24:02.240 | INFO     | backend.api.ask:ask:23 - Repository: fair-income-prediction
+2026-08-04 20:24:02.241 | INFO     | backend.api.ask:ask:27 - Question: explain adult data set
+2026-08-04 20:24:02.241 | INFO     | backend.services.vector_store:search:53 - Searching: explain adult data set
+2026-08-04 20:24:02.392 | SUCCESS  | backend.services.vector_store:search:60 - 5 Results Found.
